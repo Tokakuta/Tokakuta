@@ -60,7 +60,6 @@ I learn by building small tools and labs, from network scanning to AI agents and
       <img src="https://img.shields.io/badge/WSL-161b22?logo=windows&logoColor=white&style=flat" alt="WSL" />
       <img src="https://img.shields.io/badge/SSH_%26_SCP-161b22?logo=gnubash&logoColor=white&style=flat" alt="SSH & SCP" />
       <img src="https://img.shields.io/badge/fping-161b22?style=flat" alt="fping" />
-      <img src="https://img.shields.io/badge/Packet_Tracer-161b22?logo=cisco&logoColor=white&style=flat" alt="Packet Tracer" />
       <img src="https://img.shields.io/badge/Logisim-161b22?style=flat" alt="Logisim" />
     </td>
   </tr>
