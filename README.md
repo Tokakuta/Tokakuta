@@ -44,6 +44,7 @@ I learn by building small tools and labs, from network scanning to AI agents and
     <td>
       <img src="Assets/nmap.png" alt="Nmap" title="Nmap" height="40" />
       <img src="Assets/wireshark.png" alt="Wireshark" title="Wireshark" height="40" />
+      <img src="Assets/cisco.png" alt="Cisco" title="Cisco" height="40" />
     </td>
   </tr>
   <tr>
