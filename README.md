@@ -68,13 +68,13 @@ I build small, practical tools to learn how systems really work, from AI agents 
 
 ---
 
-<!-- Uncomment once real projects are published
 ## Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [repo-name](https://github.com/tokakuta/repo-name) | One-line description | Python · n8n |
--->
+| [netscan](https://github.com/tokakuta/netscan) | Finds live hosts on a LAN, scans their open ports and writes a Markdown report. `--diff` lists what changed since the previous scan | Python · fping · nmap |
+
+---
 
 ## GitHub Stats
 
