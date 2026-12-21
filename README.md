@@ -37,6 +37,7 @@ I learn by building small tools and labs, from network scanning to AI agents and
       <img src="Assets/claude.png" alt="Claude" title="Claude" height="40" />
       <a href="https://github.com/NousResearch/hermes-agent"><img src="Assets/hermes.png" alt="Hermes Agent" title="Hermes Agent" height="40" /></a>
       <img src="Assets/n8n.png" alt="n8n" title="n8n" height="40" />
+      <img src="Assets/perplexity.png" alt="Perplexity" title="Perplexity" height="40" />
     </td>
   </tr>
   <tr>
