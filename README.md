@@ -14,7 +14,7 @@
 
 I learn by building small tools and labs, from network scanning to AI agents and electronics.
 
--  **Building:** [netscan](https://github.com/tokakuta/netscan), and AI agent workflows with Claude, Hermes and n8n
+-  **Building:** [lanmark](https://github.com/tokakuta/lanmark), and AI agent workflows with Claude, Hermes and n8n
 -  **Practicing:** network analysis and system administration on virtualized labs (KVM/QEMU)
 -  **Tinkering:** Arduino and Raspberry Pi projects
 
@@ -71,7 +71,7 @@ I learn by building small tools and labs, from network scanning to AI agents and
 
 | Project | What it does | Stack |
 |---|---|---|
-| [netscan](https://github.com/tokakuta/netscan) | Finds live hosts on a LAN, scans their open ports and writes a Markdown report. `--diff` lists what changed since the previous scan | Python · fping · nmap |
+| [lanmark](https://github.com/tokakuta/lanmark) | Finds live hosts on a LAN, scans their open ports and writes a Markdown report. `--diff` lists what changed since the previous scan | Python · fping · nmap |
 
 ---
 
