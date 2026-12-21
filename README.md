@@ -1,18 +1,31 @@
-# Tokakuta
+<h1 align="center">Hi, I'm tokakuta </h1>
 
-I work on networking and security tools, automation, and small electronics projects, mostly on Linux and Raspberry Pi. I build agent workflows with Claude, Hermes Agent and n8n, and practise network administration on KVM/QEMU labs.
+<p align="center">
+  <b>Self-taught builder · AI agents · Automation · Networking & security</b>
+</p>
 
-## Projects
+<p align="center">
+  <a href="mailto:naelmc@icloud.com"><img src="https://img.shields.io/badge/Email-161b22?logo=icloud&logoColor=white&style=flat" alt="Email" /></a>
+</p>
 
-| Project | Description |
-|---|---|
-| [netscan](https://github.com/tokakuta/netscan) | Finds the live hosts on a LAN with fping, scans their ports with nmap and writes a Markdown report. `--diff` lists what changed since the previous scan. |
+---
 
-## Tools
+## About Me
+
+I build small, practical tools to learn how systems really work, from AI agents and automation workflows down to networks and embedded hardware.
+
+-  **Building:** AI agent workflows with Claude, Hermes and n8n
+-  **Practicing:** network analysis and system administration on virtualized labs (KVM/QEMU)
+-  **Tinkering:** Arduino and Raspberry Pi projects
+-  **Looking for:** <!-- TODO: internship / apprenticeship / freelance / collaborations -->
+
+---
+
+## Tech Stack
 
 <table>
   <tr>
-    <td>Programming and systems</td>
+    <td><b>Programming & Systems</b></td>
     <td>
       <a href="https://skillicons.dev">
         <img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,html,css,arduino,raspberrypi" alt="Python, Bash, Linux, Git, GitHub, HTML, CSS, Arduino, Raspberry Pi" />
@@ -20,7 +33,7 @@ I work on networking and security tools, automation, and small electronics proje
     </td>
   </tr>
   <tr>
-    <td>AI and automation</td>
+    <td><b>AI & Automation</b></td>
     <td>
       <img src="Assets/claude.png" alt="Claude" title="Claude" height="40" />
       <a href="https://github.com/NousResearch/hermes-agent"><img src="Assets/hermes.png" alt="Hermes Agent" title="Hermes Agent" height="40" /></a>
@@ -28,20 +41,20 @@ I work on networking and security tools, automation, and small electronics proje
     </td>
   </tr>
   <tr>
-    <td>Networking and security</td>
+    <td><b>Networking & Security</b></td>
     <td>
       <img src="Assets/nmap.png" alt="Nmap" title="Nmap" height="40" />
       <img src="Assets/wireshark.png" alt="Wireshark" title="Wireshark" height="40" />
     </td>
   </tr>
   <tr>
-    <td>Notes</td>
+    <td><b>Knowledge Management</b></td>
     <td>
       <img src="Assets/obsidian.png" alt="Obsidian" title="Obsidian" height="40" />
     </td>
   </tr>
   <tr>
-    <td>Other</td>
+    <td><b>Other Tools</b></td>
     <td>
       <img src="https://img.shields.io/badge/KVM%2FQEMU-161b22?logo=qemu&logoColor=white&style=flat" alt="KVM/QEMU" />
       <img src="https://img.shields.io/badge/WSL-161b22?logo=windows&logoColor=white&style=flat" alt="WSL" />
@@ -53,6 +66,21 @@ I work on networking and security tools, automation, and small electronics proje
   </tr>
 </table>
 
-## Contact
+---
 
-[naelmc@icloud.com](mailto:naelmc@icloud.com)
+<!-- Uncomment once real projects are published
+## Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [repo-name](https://github.com/tokakuta/repo-name) | One-line description | Python · n8n |
+-->
+
+## GitHub Stats
+
+<!-- The public github-readme-stats instance is often rate-limited: fork it, deploy on Vercel, then replace the domain below.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tokakuta&show_icons=true&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=00BFFF" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tokakuta&layout=compact&theme=transparent&hide_border=true&title_color=00BFFF" alt="Top languages" />
+</p>
+ -->
