@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm tokakuta </h1>
 
 <p align="center">
-  <b>Self-taught builder · AI agents · Automation · Networking & security</b>
+  <b>AI agents · Automation · Networking & security</b>
 </p>
 
 <p align="center">
@@ -12,12 +12,11 @@
 
 ## About Me
 
-I build small, practical tools to learn how systems really work, from AI agents and automation workflows down to networks and embedded hardware.
+I learn by building small tools and labs, from network scanning to AI agents and electronics.
 
--  **Building:** AI agent workflows with Claude, Hermes and n8n
+-  **Building:** [netscan](https://github.com/tokakuta/netscan), and AI agent workflows with Claude, Hermes and n8n
 -  **Practicing:** network analysis and system administration on virtualized labs (KVM/QEMU)
 -  **Tinkering:** Arduino and Raspberry Pi projects
--  **Looking for:** <!-- TODO: internship / apprenticeship / freelance / collaborations -->
 
 ---
 
