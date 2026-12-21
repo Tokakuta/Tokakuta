@@ -35,9 +35,12 @@ I learn by building small tools and labs, from network scanning to AI agents and
     <td><b>AI & Automation</b></td>
     <td>
       <img src="Assets/claude.png" alt="Claude" title="Claude" height="40" />
+      <img src="Assets/claudecode.png" alt="Claude Code" title="Claude Code" height="40" />
       <a href="https://github.com/NousResearch/hermes-agent"><img src="Assets/hermes.png" alt="Hermes Agent" title="Hermes Agent" height="40" /></a>
       <img src="Assets/n8n.png" alt="n8n" title="n8n" height="40" />
       <img src="Assets/perplexity.png" alt="Perplexity" title="Perplexity" height="40" />
+      <img src="Assets/ollama.png" alt="Ollama" title="Ollama" height="40" />
+      <img src="Assets/huggingface.png" alt="Hugging Face" title="Hugging Face" height="40" />
     </td>
   </tr>
   <tr>
