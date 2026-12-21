@@ -14,7 +14,7 @@
 
 I learn by building small tools and labs, from network scanning to AI agents and electronics.
 
--  **Building:** [lanmark](https://github.com/tokakuta/lanmark), and AI agent workflows with Claude, Hermes and n8n
+-  **Building:** [lanmark](https://github.com/tokakuta/lanmark), AI agent workflows with Claude Code, Hermes and n8n, and local models with Ollama
 -  **Practicing:** network analysis and system administration on virtualized labs (KVM/QEMU)
 -  **Tinkering:** Arduino and Raspberry Pi projects
 
@@ -52,7 +52,7 @@ I learn by building small tools and labs, from network scanning to AI agents and
     </td>
   </tr>
   <tr>
-    <td><b>Knowledge Management</b></td>
+    <td><b>Notes & Diagrams</b></td>
     <td>
       <img src="Assets/obsidian.png" alt="Obsidian" title="Obsidian" height="48" />
       <img src="Assets/drawio.png" alt="draw.io" title="draw.io" height="48" />
@@ -78,11 +78,11 @@ I learn by building small tools and labs, from network scanning to AI agents and
 |---|---|---|
 | [lanmark](https://github.com/tokakuta/lanmark) | Finds live hosts on a LAN, scans their open ports and writes a Markdown report. `--diff` lists what changed since the previous scan | Python · fping · nmap |
 
+<!-- GitHub Stats: the public github-readme-stats instance is often rate-limited: fork it, deploy on Vercel, then replace the domain below.
 ---
 
 ## GitHub Stats
 
-<!-- The public github-readme-stats instance is often rate-limited: fork it, deploy on Vercel, then replace the domain below.
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=tokakuta&show_icons=true&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=00BFFF" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tokakuta&layout=compact&theme=transparent&hide_border=true&title_color=00BFFF" alt="Top languages" />
