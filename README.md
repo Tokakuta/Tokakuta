@@ -1,16 +1,85 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm tokakuta </h1>
 
-<!--
-**Tokakuta/Tokakuta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Self-taught builder · AI agents · Automation · Networking & security</b>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="mailto:naelmc@icloud.com"><img src="https://img.shields.io/badge/Email-161b22?logo=icloud&logoColor=white&style=flat" alt="Email" /></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+---
+
+## About Me
+
+I build small, practical tools to learn how systems really work, from AI agents and automation workflows down to networks and embedded hardware.
+
+-  **Building:** AI agent workflows with Claude, Hermes and n8n
+-  **Practicing:** network analysis and system administration on virtualized labs (KVM/QEMU)
+-  **Tinkering:** Arduino and Raspberry Pi projects
+-  **Looking for:** <!-- TODO: internship / apprenticeship / freelance / collaborations -->
+
+---
+
+## Tech Stack
+
+<table>
+  <tr>
+    <td><b>Programming & Systems</b></td>
+    <td>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,html,css,arduino,raspberrypi" alt="Python, Bash, Linux, Git, GitHub, HTML, CSS, Arduino, Raspberry Pi" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td><b>AI & Automation</b></td>
+    <td>
+      <img src="Assets/claude.png" alt="Claude" title="Claude" height="40" />
+      <a href="https://github.com/NousResearch/hermes-agent"><img src="Assets/hermes.png" alt="Hermes Agent" title="Hermes Agent" height="40" /></a>
+      <img src="Assets/n8n.png" alt="n8n" title="n8n" height="40" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Networking & Security</b></td>
+    <td>
+      <img src="Assets/nmap.png" alt="Nmap" title="Nmap" height="40" />
+      <img src="Assets/wireshark.png" alt="Wireshark" title="Wireshark" height="40" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Knowledge Management</b></td>
+    <td>
+      <img src="Assets/obsidian.png" alt="Obsidian" title="Obsidian" height="40" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Other Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/KVM%2FQEMU-161b22?logo=qemu&logoColor=white&style=flat" alt="KVM/QEMU" />
+      <img src="https://img.shields.io/badge/WSL-161b22?logo=windows&logoColor=white&style=flat" alt="WSL" />
+      <img src="https://img.shields.io/badge/SSH_%26_SCP-161b22?logo=gnubash&logoColor=white&style=flat" alt="SSH & SCP" />
+      <img src="https://img.shields.io/badge/fping-161b22?style=flat" alt="fping" />
+      <img src="https://img.shields.io/badge/Packet_Tracer-161b22?logo=cisco&logoColor=white&style=flat" alt="Packet Tracer" />
+      <img src="https://img.shields.io/badge/Logisim-161b22?style=flat" alt="Logisim" />
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- Uncomment once real projects are published
+## Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [repo-name](https://github.com/tokakuta/repo-name) | One-line description | Python · n8n |
 -->
+
+## GitHub Stats
+
+<!-- The public github-readme-stats instance is often rate-limited: fork it, deploy on Vercel, then replace the domain below. -->
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tokakuta&show_icons=true&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=00BFFF" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tokakuta&layout=compact&theme=transparent&hide_border=true&title_color=00BFFF" alt="Top languages" />
+</p>
