@@ -27,7 +27,7 @@ I learn by building small tools and labs, from network scanning to AI agents and
     <td><b>Programming & Systems</b></td>
     <td>
       <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,html,css,arduino,raspberrypi" alt="Python, Bash, Linux, Git, GitHub, HTML, CSS, Arduino, Raspberry Pi" />
+        <img src="https://skillicons.dev/icons?i=python,nodejs,bash,linux,git,github,html,css,arduino,raspberrypi" alt="Python, Node.js, Bash, Linux, Git, GitHub, HTML, CSS, Arduino, Raspberry Pi" />
       </a>
     </td>
   </tr>
