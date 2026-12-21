@@ -52,6 +52,7 @@ I learn by building small tools and labs, from network scanning to AI agents and
     <td><b>Knowledge Management</b></td>
     <td>
       <img src="Assets/obsidian.png" alt="Obsidian" title="Obsidian" height="40" />
+      <img src="Assets/drawio.png" alt="draw.io" title="draw.io" height="40" />
     </td>
   </tr>
   <tr>
