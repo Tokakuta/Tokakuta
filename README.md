@@ -34,28 +34,28 @@ I learn by building small tools and labs, from network scanning to AI agents and
   <tr>
     <td><b>AI & Automation</b></td>
     <td>
-      <img src="Assets/claude.png" alt="Claude" title="Claude" height="40" />
-      <img src="Assets/claudecode.png" alt="Claude Code" title="Claude Code" height="40" />
-      <a href="https://github.com/NousResearch/hermes-agent"><img src="Assets/hermes.png" alt="Hermes Agent" title="Hermes Agent" height="40" /></a>
-      <img src="Assets/n8n.png" alt="n8n" title="n8n" height="40" />
-      <img src="Assets/perplexity.png" alt="Perplexity" title="Perplexity" height="40" />
-      <img src="Assets/ollama.png" alt="Ollama" title="Ollama" height="40" />
-      <img src="Assets/huggingface.png" alt="Hugging Face" title="Hugging Face" height="40" />
+      <img src="Assets/claude.png" alt="Claude" title="Claude" height="48" />
+      <img src="Assets/claudecode.png" alt="Claude Code" title="Claude Code" height="48" />
+      <a href="https://github.com/NousResearch/hermes-agent"><img src="Assets/hermes.png" alt="Hermes Agent" title="Hermes Agent" height="48" /></a>
+      <img src="Assets/n8n.png" alt="n8n" title="n8n" height="48" />
+      <img src="Assets/perplexity.png" alt="Perplexity" title="Perplexity" height="48" />
+      <img src="Assets/ollama.png" alt="Ollama" title="Ollama" height="48" />
+      <img src="Assets/huggingface.png" alt="Hugging Face" title="Hugging Face" height="48" />
     </td>
   </tr>
   <tr>
     <td><b>Networking & Security</b></td>
     <td>
-      <img src="Assets/nmap.png" alt="Nmap" title="Nmap" height="40" />
-      <img src="Assets/wireshark.png" alt="Wireshark" title="Wireshark" height="40" />
-      <img src="Assets/cisco.png" alt="Cisco" title="Cisco" height="40" />
+      <img src="Assets/nmap.png" alt="Nmap" title="Nmap" height="48" />
+      <img src="Assets/wireshark.png" alt="Wireshark" title="Wireshark" height="48" />
+      <img src="Assets/cisco.png" alt="Cisco" title="Cisco" height="48" />
     </td>
   </tr>
   <tr>
     <td><b>Knowledge Management</b></td>
     <td>
-      <img src="Assets/obsidian.png" alt="Obsidian" title="Obsidian" height="40" />
-      <img src="Assets/drawio.png" alt="draw.io" title="draw.io" height="40" />
+      <img src="Assets/obsidian.png" alt="Obsidian" title="Obsidian" height="48" />
+      <img src="Assets/drawio.png" alt="draw.io" title="draw.io" height="48" />
     </td>
   </tr>
   <tr>
