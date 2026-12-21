@@ -78,8 +78,9 @@ I build small, practical tools to learn how systems really work, from AI agents 
 
 ## GitHub Stats
 
-<!-- The public github-readme-stats instance is often rate-limited: fork it, deploy on Vercel, then replace the domain below. -->
+<!-- The public github-readme-stats instance is often rate-limited: fork it, deploy on Vercel, then replace the domain below.
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=tokakuta&show_icons=true&theme=transparent&hide_border=true&title_color=00BFFF&icon_color=00BFFF" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tokakuta&layout=compact&theme=transparent&hide_border=true&title_color=00BFFF" alt="Top languages" />
 </p>
+ -->
